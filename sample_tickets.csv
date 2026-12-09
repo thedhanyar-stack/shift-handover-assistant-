@@ -1,0 +1,31 @@
+title,category,priority,status,opened_hours_ago,resolved_hours_ago,note
+Email server not reachable,Network,Critical,In Progress,5,,Waiting for L2 network team
+Payroll application login failing,Access,Critical,Open,3.3,,Not yet picked up
+Shared drive not accessible for Finance team,Network,Critical,In Progress,1,,Checking folder permissions
+VPN not connecting from home,Network,High,Open,9,,User tried restart with no luck
+Laptop not booting - black screen,Hardware,High,In Progress,6.5,,Replacement laptop requested
+Outlook not syncing emails,Software,High,Open,2,,
+Teams audio not working in meetings,Software,High,In Progress,4,,Driver update pending
+Printer offline on second floor,Hardware,Medium,Open,30,,User is waiting
+Password reset - account locked,Access,Medium,Open,19,,Identity verification pending
+Software installation request - PDF reader,Request,Medium,In Progress,10,,Approval received
+Wi-Fi drops in meeting room 3,Network,Medium,Open,22,,Access point check needed
+Monitor flickering,Hardware,Medium,Open,5,,
+New joiner laptop setup,Request,Medium,In Progress,12,,Waiting for manager approval
+Slow computer after Windows update,Software,Medium,Open,26,,Needs disk cleanup
+Keyboard keys not working,Hardware,Low,Open,80,,Spare keyboard not available
+Request for second monitor,Request,Low,Open,56,,Waiting for stock
+Mouse not detected,Hardware,Low,In Progress,20,,
+Update antivirus on reception PC,Software,Low,Open,10,,
+Shared mailbox access request,Access,Low,Open,30,,
+Webcam not detected,Hardware,High,Open,0.5,,
+Excel crashes on large file,Software,Medium,In Progress,15,,Repair installation tried
+Cannot connect to office Wi-Fi,Network,High,In Progress,1.5,,
+Forgot email password,Access,Medium,Resolved,6,2,Password reset done
+Printer driver install,Software,Low,Resolved,20,5,Installed remotely
+Laptop battery draining fast,Hardware,Medium,Resolved,30,18,Battery replaced
+Teams not opening,Software,High,Closed,40,30,Confirmed fixed by user
+Access card not working,Access,Medium,Resolved,10,3,Card reactivated
+Network cable replaced at desk 14,Network,Low,Closed,50,35,
+VPN client reinstall,Network,High,Resolved,9,1,Reinstalled and tested
+Printer toner request,Request,Low,Closed,70,60,Delivered
