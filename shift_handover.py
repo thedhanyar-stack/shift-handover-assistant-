@@ -298,7 +298,6 @@ def describe_time(ticket, now):
     return f"{remaining:.1f} hours left"
 
 
-# -------------------- TICKET RANKING --------------------
 
 def rank_tickets(tickets, now):
     """Rank tickets from most urgent to least urgent."""
